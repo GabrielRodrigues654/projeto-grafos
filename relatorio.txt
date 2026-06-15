@@ -1,0 +1,37 @@
+Relatório – Projeto de Grafos
+
+1. Domínio Escolhido
+
+O projeto representa uma rede de cidades conectadas por estradas. Cada cidade é representada por um vértice e cada estrada por uma aresta.
+
+2. Tipo de Grafo
+
+O grafo é não direcionado, pois as estradas podem ser percorridas em ambos os sentidos.
+
+As arestas possuem peso, que representa a distância em quilômetros entre as cidades.
+
+3. Representação Utilizada
+
+Foi utilizada uma lista de adjacência para armazenar o grafo.
+
+Essa estrutura foi escolhida porque consome menos memória do que uma matriz de adjacência quando o número de conexões é relativamente pequeno em relação ao número de vértices.
+
+4. Busca em Largura (BFS)
+
+Foi implementada a Busca em Largura (Breadth-First Search).
+
+O algoritmo utiliza uma fila para visitar os vértices por níveis, permitindo descobrir todas as cidades alcançáveis a partir de uma cidade inicial.
+
+5. Algoritmo de Dijkstra
+
+Foi implementado o algoritmo de Dijkstra para calcular o menor caminho entre as cidades.
+
+O resultado representa a menor distância entre uma cidade de origem e as demais cidades do grafo.
+
+6. Aplicação Real
+
+Sistemas de GPS, aplicativos de mapas e empresas de logística utilizam algoritmos semelhantes para encontrar rotas eficientes.
+
+7. Limitações
+
+Se o número de cidades e estradas aumentar significativamente, o consumo de memória e o tempo de processamento também aumentarão, exigindo estruturas e algoritmos mais eficientes.
